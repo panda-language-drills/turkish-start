@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="theme-color" content="#416F9F">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>Türkçe Start</title>
+    <meta name="apple-mobile-web-app-title" content="Türkçe Start" />
+    <script>
+      (function () {
+        try {
+          var bar = { 'graphite': '#485258', 'indian-summer': '#8A6910', 'harvest-moon': '#80652F', 'spring-garden': '#376AC1', 'blue-horizon': '#246DA8' };
+          var id = localStorage.getItem('turkce-practice:colour-scheme');
+          if (!Object.prototype.hasOwnProperty.call(bar, id)) return;
+          document.documentElement.setAttribute('data-scheme', id);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', bar[id]);
+        } catch (e) { /* storage blocked: the default colours */ }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C43MdE3f.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DZk2OjXr.css">
+    <link rel="manifest" href="manifest.webmanifest">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
