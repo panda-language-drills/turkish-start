@@ -14,6 +14,8 @@
     <script>
       (function () {
         try {
+          var look = localStorage.getItem('turkce-practice:light-dark');
+          if (look === 'light' || look === 'dark') document.documentElement.setAttribute('data-theme', look);
           var bar = { 'graphite': '#485258', 'indian-summer': '#8A6910', 'harvest-moon': '#80652F', 'spring-garden': '#376AC1', 'blue-horizon': '#246DA8' };
           var id = localStorage.getItem('turkce-practice:colour-scheme');
           if (!Object.prototype.hasOwnProperty.call(bar, id)) return;
@@ -23,8 +25,8 @@
         } catch (e) { /* storage blocked: the default colours */ }
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-pD0BjqkC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D41VNEMr.css">
+    <script type="module" crossorigin src="./assets/index-DNtN7Lj4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-hjdoNkAT.css">
     <link rel="manifest" href="manifest.webmanifest">
   </head>
   <body>
